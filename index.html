@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Songho</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="accueil-body">
+  <div class="stars"></div>
+
+  <main class="accueil-main">
+    <!-- Logo -->
+    <div class="logo-wrap">
+      <div class="logo-circle">SO</div>
+      <h1 class="logo-title">SONGHO</h1>
+    </div>
+    <div class="logo-dots">• • • • •</div>
+
+    <!-- Formulaire -->
+    <div class="form-card">
+      <h2 class="form-title">ENREGISTREMENT DES JOUEURS</h2>
+
+      <div class="player-block">
+        <div class="player-badge nord-badge">NORD</div>
+        <label>Joueur 1</label>
+        <div class="input-row">
+          <span class="input-icon">⚡</span>
+          <input id="player-nord" type="text" placeholder="Nom du joueur Nord..." maxlength="20">
+        </div>
+      </div>
+
+      <div class="vs-sep">VS</div>
+
+      <div class="player-block">
+        <div class="player-badge sud-badge">SUD</div>
+        <label>Joueur 2</label>
+        <div class="input-row">
+          <span class="input-icon">✕</span>
+          <input id="player-sud" type="text" placeholder="Nom du joueur Sud..." maxlength="20">
+        </div>
+      </div>
+
+      <p id="error-msg" class="error hidden">Veuillez entrer les deux noms.</p>
+
+      <button class="btn-start" onclick="startGame()">COMMENCER LA PARTIE</button>
+    </div>
+
+    <footer class="accueil-footer">
+      RÉALISÉ PAR NYUMEA PEHA DARYL G. · UNIVERSITÉ DE YAOUNDÉ 1 · LICENCE 2
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

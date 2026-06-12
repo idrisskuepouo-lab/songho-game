@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Songho – Partie</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="game.css">
+</head>
+<body class="game-body">
+
+  <!-- Header -->
+  <header class="g-header">
+    <div class="g-logo">SONGHO</div>
+    <div class="g-header-actions">
+      <button class="btn-action" id="btn-annuler" onclick="annulerCoup()">ANNULER</button>
+      <button class="btn-action btn-quitter" onclick="nouvellePartie()">NOUVELLE PARTIE</button>
+    </div>
+  </header>
+
+  <!-- Scores -->
+  <div class="scores-bar">
+    <div class="score-card nord-card" id="sc-nord">
+      <div class="sc-avatar nord-av" id="av-nord">S</div>
+      <div class="sc-info">
+        <div class="sc-name" id="nm-nord">Nord</div>
+        <div class="sc-camp">CAMP NORD</div>
+      </div>
+      <div class="sc-val" id="sv-nord">0</div>
+      <div class="sc-sub">GRAINES CAPTURÉES</div>
+    </div>
+
+    <div class="tour-badge" id="tour-badge">Q5XX</div>
+
+    <div class="score-card sud-card" id="sc-sud">
+      <div class="sc-avatar sud-av" id="av-sud">Q</div>
+      <div class="sc-info">
+        <div class="sc-name" id="nm-sud">Sud</div>
+        <div class="sc-camp">CAMP SUD</div>
+      </div>
+      <div class="sc-val" id="sv-sud">0</div>
+      <div class="sc-sub">GRAINES CAPTURÉES</div>
+    </div>
+  </div>
+
+  <!-- Plateau -->
+  <div class="plateau-wrap">
+    <div class="camp-label" id="cl-nord"></div>
+    <div class="plateau" id="plateau"></div>
+    <div class="camp-label" id="cl-sud"></div>
+  </div>
+
+  <!-- Infos bas -->
+  <div class="infos-bas">
+    <div class="info-block">
+      <div class="info-titre">DERNIER COUP</div>
+      <div class="info-val" id="dernier-coup">Aucun coup joué.</div>
+    </div>
+    <div class="info-block">
+      <div class="info-titre">HISTORIQUE</div>
+      <ul id="historique"></ul>
+    </div>
+  </div>
+
+  <!-- Modal fin -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <h2 id="modal-titre">Partie terminée !</h2>
+      <p id="modal-corps"></p>
+      <button class="btn-start" onclick="location.href='index.html'">NOUVELLE PARTIE</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
